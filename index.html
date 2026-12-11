@@ -3,276 +3,271 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#15233f">
+<meta name="theme-color" content="#0A1628">
 <meta name="description" content="Supreme Stars Cleaning LLC offers home cleaning in Fitchburg, Wisconsin. Call Marisol to discuss your cleaning needs and request a quote.">
 <title>Supreme Stars Cleaning LLC | Fitchburg, WI</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2315223f'/%3E%3Cpath d='M16 5l3.1 6.6 7.2.9-5.3 5 1.4 7.1L16 21.1l-6.4 3.5 1.4-7.1-5.3-5 7.2-.9z' fill='%23d8b56a'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230A1628'/%3E%3Cpath d='M16 4l2.4 9.6L28 16l-9.6 2.4L16 28l-2.4-9.6L4 16l9.6-2.4z' fill='%23F0CB78'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
 :root{
-  --alabaster:#fbf8f2;
-  --ivory:#f4efe5;
-  --sand:#ebe3d3;
-  --navy:#15233f;
-  --navy-2:#1d2f52;
-  --ink:#1b2437;
-  --muted:#5b6477;
-  --gold:#c9a24f;
-  --gold-soft:#e6cf98;
-  --champagne:#f3e7c9;
-  --sage:#dfe8df;
-  --sage-ink:#3f5e50;
-  --line:rgba(21,35,63,.12);
-  --serif:'Fraunces',Georgia,'Times New Roman',serif;
-  --sans:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
-  --shadow:0 24px 60px -28px rgba(21,35,63,.35);
-  --r:22px;
+  --white:#FFFFFF;
+  --porcelain:#F8FAFC;
+  --ice:#F0F6FA;
+  --midnight:#0A1628;
+  --midnight-2:#0F2037;
+  --ink:#0A1628;
+  --muted:#53627a;
+  --gold:#D6A84E;
+  --gold-hi:#F0CB78;
+  --gold-deep:#9C7425;
+  --hair:rgba(10,22,40,.10);
+  --hair-light:rgba(255,255,255,.14);
+  --display:'Cormorant Garamond','Playfair Display',Georgia,'Times New Roman',serif;
+  --body:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;
+  --ease:cubic-bezier(.2,.7,.2,1);
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{margin:0;background:var(--alabaster);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.65;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-img,svg{max-width:100%}
+body{margin:0;background:var(--white);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 a{color:inherit;text-decoration:none}
-.wrap{width:min(1160px,calc(100% - 48px));margin:0 auto}
-h1,h2,h3{font-family:var(--serif);font-weight:500;letter-spacing:-.015em;color:var(--navy);margin:0}
-h2{font-size:clamp(34px,4.2vw,52px);line-height:1.08}
-h3{font-size:24px;line-height:1.2}
 p{margin:0}
-em,i.serif{font-style:italic}
-
-.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;color:var(--sage-ink)}
-.eyebrow svg{width:14px;height:14px;fill:var(--gold);flex:none}
+svg{display:block}
+.wrap{width:min(1200px,calc(100% - 56px));margin:0 auto}
+h1,h2,h3{font-family:var(--display);font-weight:600;margin:0;letter-spacing:-.02em;line-height:.98;color:var(--midnight)}
+h2{font-size:clamp(44px,6vw,84px)}
+h2 em,h1 em,.quote em{font-style:italic;font-weight:500;color:var(--gold-deep)}
+.eyebrow{display:inline-flex;align-items:center;gap:14px;font-size:11.5px;font-weight:700;letter-spacing:.28em;text-transform:uppercase;color:var(--gold-deep)}
+.eyebrow:before{content:"";width:34px;height:1px;background:currentColor}
+.dark .eyebrow,.on-dark .eyebrow{color:var(--gold-hi)}
 
 /* buttons */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;font-weight:600;font-size:15px;border:1.5px solid transparent;transition:transform .18s ease,box-shadow .18s ease,background .18s ease,color .18s ease;white-space:nowrap}
-.btn svg{width:18px;height:18px;flex:none}
-.btn-gold{background:linear-gradient(180deg,#dcba6d,#c9a24f);color:var(--navy);box-shadow:0 10px 24px -12px rgba(201,162,79,.9),inset 0 1px 0 rgba(255,255,255,.45)}
-.btn-gold:hover{transform:translateY(-2px);box-shadow:0 16px 30px -14px rgba(201,162,79,1),inset 0 1px 0 rgba(255,255,255,.45)}
-.btn-navy{background:var(--navy);color:#fff}
-.btn-navy:hover{background:var(--navy-2);transform:translateY(-2px)}
-.btn-line{border-color:rgba(21,35,63,.25);color:var(--navy);background:transparent}
-.btn-line:hover{border-color:var(--navy);background:#fff}
-.btn-line-light{border-color:rgba(255,255,255,.35);color:#fff}
-.btn-line-light:hover{border-color:#fff;background:rgba(255,255,255,.08)}
+.btn{position:relative;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:56px;padding:0 30px;border-radius:999px;font-weight:700;font-size:14.5px;letter-spacing:.02em;border:1px solid transparent;transition:transform .35s var(--ease),box-shadow .35s var(--ease),background .25s,border-color .25s,color .25s;white-space:nowrap;isolation:isolate}
+.btn .arr{width:20px;height:20px;transition:transform .35s var(--ease);flex:none}
+.btn:hover .arr{transform:translateX(5px)}
+.btn-gold{background:linear-gradient(135deg,var(--gold-hi),var(--gold) 55%,#C79637);color:var(--midnight);box-shadow:0 14px 34px -14px rgba(214,168,78,.95),inset 0 1px 0 rgba(255,255,255,.6)}
+.btn-gold:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(105deg,transparent 30%,rgba(255,255,255,.65) 50%,transparent 70%);transform:translateX(-120%);transition:transform .8s var(--ease)}
+.btn-gold:hover{transform:translateY(-3px);box-shadow:0 22px 40px -14px rgba(214,168,78,1),inset 0 1px 0 rgba(255,255,255,.6)}
+.btn-gold:hover:before{transform:translateX(120%)}
+.btn-ghost{color:#fff;border-color:rgba(255,255,255,.28);background:rgba(255,255,255,.04)}
+.btn-ghost:hover{border-color:var(--gold-hi);color:var(--gold-hi);transform:translateY(-3px)}
+.btn-dark{background:var(--midnight);color:#fff}
+.btn-dark:hover{transform:translateY(-3px);box-shadow:0 20px 36px -16px rgba(10,22,40,.7)}
+.btn-dark .arr{stroke:var(--gold-hi)}
 
-/* top bar */
-.topbar{background:var(--navy);color:#e8e3d6;font-size:13px}
-.topbar .wrap{min-height:38px;display:flex;align-items:center;justify-content:space-between;gap:16px}
-.topbar span{display:inline-flex;align-items:center;gap:8px}
-.topbar svg{width:14px;height:14px;fill:var(--gold-soft)}
-.topbar a{color:#fff;font-weight:600}
-
-/* header */
-.site-header{position:sticky;top:0;z-index:50;background:rgba(251,248,242,.86);backdrop-filter:saturate(160%) blur(14px);-webkit-backdrop-filter:saturate(160%) blur(14px);border-bottom:1px solid var(--line)}
-.nav{height:80px;display:flex;align-items:center;justify-content:space-between;gap:24px}
-.brand{display:flex;align-items:center;gap:13px;min-width:0}
-.brand-mark{width:44px;height:44px;border-radius:13px;background:var(--navy);display:grid;place-items:center;flex:none;box-shadow:inset 0 0 0 1px rgba(230,207,152,.35)}
-.brand-mark svg{width:24px;height:24px;fill:var(--gold-soft)}
-.brand-name{font-family:var(--serif);font-size:21px;line-height:1;color:var(--navy);letter-spacing:-.01em;white-space:nowrap}
-.brand-name b{font-weight:600}
-.brand-name span{color:#9a7a2e}
-.brand small{display:block;font-family:var(--sans);font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-top:6px;font-weight:600}
-.navlinks{display:flex;gap:34px;font-size:15px;font-weight:500;color:var(--navy)}
-.navlinks a{position:relative;padding:8px 0}
-.navlinks a:after{content:"";position:absolute;left:0;right:100%;bottom:2px;height:1.5px;background:var(--gold);transition:right .2s ease}
+/* nav */
+.site-header{position:sticky;top:0;z-index:80;background:rgba(10,22,40,.9);backdrop-filter:saturate(170%) blur(18px);-webkit-backdrop-filter:saturate(170%) blur(18px);border-bottom:1px solid var(--hair-light)}
+.nav{height:78px;display:flex;align-items:center;justify-content:space-between;gap:24px;position:relative}
+.brand{display:flex;align-items:center;gap:14px;min-width:0}
+.mark{width:40px;height:40px;flex:none}
+.brand-txt{font-family:var(--display);font-weight:700;font-size:25px;letter-spacing:.005em;color:#fff;line-height:1;white-space:nowrap}
+.brand-txt i{font-weight:500;color:var(--gold-hi)}
+.brand-txt small{display:block;font-family:var(--body);font-style:normal;font-weight:600;font-size:9.5px;letter-spacing:.3em;text-transform:uppercase;color:rgba(255,255,255,.55);margin-top:7px}
+.navlinks{display:flex;gap:38px;font-size:13px;font-weight:600;letter-spacing:.06em;color:rgba(255,255,255,.82)}
+.navlinks a{position:relative;padding:8px 0;transition:color .2s}
+.navlinks a:after{content:"";position:absolute;left:0;right:100%;bottom:2px;height:1px;background:var(--gold-hi);transition:right .35s var(--ease)}
+.navlinks a:hover{color:#fff}
 .navlinks a:hover:after{right:0}
-.nav-cta{padding:0 20px;min-height:46px;font-size:14px}
+.nav-cta{min-height:46px;padding:0 22px;font-size:13.5px}
 .menu-btn{display:none}
 
 /* hero */
-.hero{position:relative;overflow:hidden;padding:84px 0 96px}
+.hero{position:relative;overflow:hidden;background:var(--midnight);color:#fff;padding:96px 0 0}
 .hero:before{content:"";position:absolute;inset:0;background:
-  radial-gradient(900px 520px at 92% 8%,rgba(230,207,152,.38),transparent 60%),
-  radial-gradient(700px 500px at -5% 100%,rgba(223,232,223,.7),transparent 60%);
-  pointer-events:none}
-.hero:after{content:"";position:absolute;inset:0;opacity:.5;pointer-events:none;background-image:radial-gradient(rgba(21,35,63,.07) 1px,transparent 1px);background-size:26px 26px;mask-image:linear-gradient(180deg,#000,transparent 80%);-webkit-mask-image:linear-gradient(180deg,#000,transparent 80%)}
-.hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.08fr .92fr;gap:64px;align-items:center}
-.hero h1{font-size:clamp(46px,6.2vw,82px);line-height:1.0;margin:22px 0 24px;letter-spacing:-.025em}
-.hero h1 em{font-weight:400;color:#9a7a2e;position:relative;white-space:nowrap}
-.lead{font-size:clamp(17px,1.35vw,19px);color:var(--muted);max-width:540px}
-.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
-.trust-row{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:36px;padding-top:26px;border-top:1px solid var(--line);font-size:14px;color:var(--navy);font-weight:500}
-.trust-row span{display:inline-flex;align-items:center;gap:9px}
-.trust-row svg{width:17px;height:17px;stroke:var(--gold);fill:none;stroke-width:2.2;flex:none}
+  radial-gradient(760px 620px at 82% 38%,rgba(240,203,120,.30),transparent 62%),
+  radial-gradient(900px 500px at 8% 110%,rgba(80,140,200,.20),transparent 65%),
+  linear-gradient(180deg,#0A1628,#0B1A2F)}
+.hero .grain{position:absolute;inset:0;opacity:.5;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:72px 72px;mask-image:radial-gradient(ellipse at 70% 40%,#000,transparent 72%);-webkit-mask-image:radial-gradient(ellipse at 70% 40%,#000,transparent 72%)}
+.hero-grid{position:relative;z-index:2;display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center;padding-bottom:110px}
+.hero h1{color:#fff;font-size:clamp(56px,7vw,100px);line-height:.92;letter-spacing:-.035em;margin:30px 0 32px;font-weight:600}
+.hero h1 em{color:var(--gold-hi);font-weight:500;display:block}
+.lead{font-size:clamp(16px,1.3vw,18.5px);color:rgba(255,255,255,.74);max-width:500px;line-height:1.75}
+.hero-actions{display:flex;flex-wrap:wrap;gap:14px;margin-top:40px}
+.facts{position:relative;z-index:2;border-top:1px solid var(--hair-light);background:rgba(255,255,255,.03);backdrop-filter:blur(6px)}
+.facts .wrap{display:grid;grid-template-columns:repeat(3,1fr)}
+.fact{padding:26px 28px 26px 0;display:flex;align-items:center;gap:16px;font-size:14.5px;color:rgba(255,255,255,.88);font-weight:500}
+.fact+.fact{padding-left:28px;border-left:1px solid var(--hair-light)}
+.fact svg{width:22px;height:22px;flex:none;fill:var(--gold-hi)}
+.fact b{display:block;font-family:var(--display);font-size:22px;font-weight:600;color:#fff;line-height:1.1}
+.fact span{font-size:12.5px;color:rgba(255,255,255,.58);letter-spacing:.02em}
 
-/* hero visual */
-.visual{position:relative;aspect-ratio:1/1.02;max-width:500px;justify-self:end;width:100%}
-.visual .card-main{position:absolute;inset:6% 4% 8% 10%;border-radius:28px;background:linear-gradient(160deg,var(--navy) 0%,#22355c 100%);box-shadow:var(--shadow);overflow:hidden;color:#fff}
-.visual .card-main:before{content:"";position:absolute;inset:0;background:radial-gradient(420px 300px at 80% 0%,rgba(230,207,152,.28),transparent 65%)}
-.visual .card-main:after{content:"";position:absolute;inset:14px;border:1px solid rgba(230,207,152,.28);border-radius:20px;pointer-events:none}
-.scene{position:absolute;inset:0;width:100%;height:100%}
-.card-label{position:absolute;left:34px;bottom:32px;right:34px;z-index:2}
-.card-label small{display:block;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold-soft);font-weight:600}
-.card-label strong{display:block;font-family:var(--serif);font-weight:500;font-size:26px;margin-top:6px;line-height:1.15}
-.float-card{position:absolute;background:#fff;border-radius:18px;box-shadow:0 18px 40px -20px rgba(21,35,63,.4);border:1px solid var(--line);padding:14px 18px;display:flex;align-items:center;gap:12px;z-index:3}
-.float-card .ic{width:40px;height:40px;border-radius:12px;background:var(--champagne);display:grid;place-items:center;flex:none}
-.float-card .ic svg{width:20px;height:20px;stroke:var(--navy);fill:none;stroke-width:1.8}
-.float-card b{display:block;font-size:14px;color:var(--navy);line-height:1.2}
-.float-card span{font-size:12px;color:var(--muted)}
-.fc-1{top:0;left:0}
-.fc-2{right:0;bottom:0}
-.spark{position:absolute;fill:var(--gold);z-index:3}
-.spark.a{width:26px;height:26px;top:9%;right:2%}
-.spark.b{width:16px;height:16px;bottom:16%;left:3%}
+/* hero art */
+.art{position:relative;aspect-ratio:1/1;width:100%;max-width:520px;justify-self:end}
+.art .orbit{position:absolute;inset:0;width:100%;height:100%}
+.art .core{position:absolute;left:50%;top:50%;width:46%;height:46%;transform:translate(-50%,-50%);filter:drop-shadow(0 0 40px rgba(240,203,120,.55))}
+.art .core svg{width:100%;height:100%;animation:float 7s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-10px) rotate(2deg)}}
+.pill{position:absolute;display:flex;align-items:center;gap:12px;padding:12px 20px 12px 14px;border-radius:999px;background:rgba(255,255,255,.96);color:var(--midnight);box-shadow:0 24px 50px -20px rgba(0,0,0,.6);font-size:13px;line-height:1.25;font-weight:600;z-index:3}
+.pill .dot{width:34px;height:34px;border-radius:50%;background:linear-gradient(135deg,var(--gold-hi),var(--gold));display:grid;place-items:center;flex:none}
+.pill .dot svg{width:17px;height:17px;stroke:var(--midnight);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.pill span{display:block;font-weight:500;font-size:11.5px;color:var(--muted)}
+.pill.p1{left:-4%;top:12%}
+.pill.p2{right:-2%;bottom:14%}
+.tw{position:absolute;fill:var(--gold-hi)}
+.tw.t1{width:22px;height:22px;top:8%;right:16%}
+.tw.t2{width:14px;height:14px;top:46%;left:2%;opacity:.8}
+.tw.t3{width:18px;height:18px;bottom:6%;left:30%;opacity:.9}
 
-/* ribbon */
-.ribbon{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--ivory)}
-.ribbon .wrap{display:flex;align-items:center;justify-content:center;gap:clamp(18px,5vw,64px);min-height:74px;flex-wrap:wrap;padding:14px 0}
-.ribbon span{font-family:var(--serif);font-style:italic;font-size:clamp(19px,2vw,24px);color:var(--navy)}
-.ribbon svg{width:16px;height:16px;fill:var(--gold);flex:none}
+/* marquee */
+.band{background:var(--porcelain);border-bottom:1px solid var(--hair);overflow:hidden}
+.band .wrap{display:flex;align-items:center;justify-content:center;gap:clamp(20px,5vw,70px);min-height:82px;flex-wrap:wrap;padding:12px 0}
+.band span{font-family:var(--display);font-style:italic;font-weight:500;font-size:clamp(24px,2.6vw,34px);color:var(--midnight)}
+.band svg{width:16px;height:16px;fill:var(--gold)}
 
-/* sections */
-section{scroll-margin-top:90px}
-.services{padding:110px 0 100px}
-.section-head{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:end;margin-bottom:52px}
-.section-head h2{margin-top:16px}
-.section-head p{color:var(--muted);font-size:17px;max-width:440px;justify-self:end}
-.service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
-.service{position:relative;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:34px 30px 32px;transition:transform .2s ease,box-shadow .2s ease,border-color .2s ease;overflow:hidden}
-.service:before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:linear-gradient(90deg,var(--gold),var(--gold-soft));transform:scaleX(0);transform-origin:left;transition:transform .3s ease}
-.service:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:rgba(201,162,79,.45)}
-.service:hover:before{transform:scaleX(1)}
-.service .head{display:flex;align-items:center;justify-content:space-between;margin-bottom:26px}
-.service .ic{width:58px;height:58px;border-radius:16px;background:var(--ivory);display:grid;place-items:center;border:1px solid var(--line)}
-.service .ic svg{width:28px;height:28px;stroke:var(--navy);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
-.service .num{font-family:var(--serif);font-style:italic;font-size:15px;color:#a08a55;letter-spacing:.04em}
-.service h3{margin-bottom:10px}
-.service p{color:var(--muted);font-size:15.5px}
-.service ul{list-style:none;padding:18px 0 0;margin:20px 0 0;border-top:1px dashed var(--line);display:grid;gap:9px}
-.service li{display:flex;gap:10px;align-items:flex-start;font-size:14.5px;color:var(--navy);font-weight:500}
-.service li svg{width:16px;height:16px;flex:none;margin-top:4px;fill:var(--gold)}
-.services-note{margin-top:34px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;background:var(--sage);border-radius:18px;padding:20px 26px}
-.services-note p{color:var(--sage-ink);font-weight:500}
-.services-note a{font-weight:600;color:var(--navy);display:inline-flex;align-items:center;gap:8px;border-bottom:1.5px solid var(--gold);padding-bottom:2px}
-.services-note a svg{width:16px;height:16px}
+/* services */
+.services{padding:140px 0 130px;background:linear-gradient(180deg,#fff,var(--ice) 130%);position:relative}
+section{scroll-margin-top:78px}
+.sec-head{display:grid;grid-template-columns:1.25fr .75fr;gap:60px;align-items:end;margin-bottom:72px}
+.sec-head h2{margin-top:26px}
+.sec-head p{color:var(--muted);font-size:17px;max-width:420px;justify-self:end;padding-left:24px;border-left:1px solid var(--gold)}
+.bento{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border:1px solid var(--hair);background:#fff;border-radius:6px;box-shadow:0 40px 80px -50px rgba(10,22,40,.4)}
+.svc{position:relative;padding:44px 38px 40px;display:flex;flex-direction:column;min-height:440px;transition:background .45s var(--ease),color .45s;overflow:hidden}
+.svc+.svc{border-left:1px solid var(--hair)}
+.svc .no{font-family:var(--display);font-weight:500;font-size:96px;line-height:.8;letter-spacing:-.04em;color:transparent;-webkit-text-stroke:1px rgba(10,22,40,.32);transition:-webkit-text-stroke-color .4s,color .4s}
+.svc .ic{margin-top:44px;width:58px;height:58px;border-radius:50%;border:1px solid var(--hair);display:grid;place-items:center;transition:all .45s var(--ease);background:#fff}
+.svc .ic svg{width:26px;height:26px;stroke:var(--midnight);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;transition:stroke .3s}
+.svc h3{font-size:36px;margin:28px 0 14px;line-height:1.02;transition:color .3s}
+.svc p{flex:1;color:var(--muted);font-size:15px;transition:color .3s}
+.svc ul{list-style:none;padding:20px 0 0;margin:24px 0 0;border-top:1px solid var(--hair);display:grid;gap:10px;transition:border-color .3s}
+.svc li{display:flex;gap:12px;align-items:center;font-size:13.5px;font-weight:600;letter-spacing:.01em}
+.svc li:before{content:"";width:7px;height:7px;background:var(--gold);transform:rotate(45deg);flex:none}
+.svc:hover{background:var(--midnight)}
+.svc:hover h3,.svc:hover li{color:#fff}
+.svc:hover p{color:rgba(255,255,255,.7)}
+.svc:hover ul{border-color:var(--hair-light)}
+.svc:hover .no{-webkit-text-stroke-color:var(--gold-hi)}
+.svc:hover .ic{background:linear-gradient(135deg,var(--gold-hi),var(--gold));border-color:transparent;transform:rotate(-8deg) scale(1.06)}
+.svc:hover .ic svg{stroke:var(--midnight)}
+.svc:first-child{border-radius:6px 0 0 6px}.svc:last-child{border-radius:0 6px 6px 0}
+.svc-note{margin-top:34px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;padding:0 4px}
+.svc-note p{font-family:var(--display);font-style:italic;font-size:26px;color:var(--midnight);font-weight:500}
+.svc-note a{display:inline-flex;align-items:center;gap:10px;font-weight:700;font-size:14px;letter-spacing:.04em;border-bottom:1px solid var(--gold);padding-bottom:4px;color:var(--midnight)}
+.svc-note a svg{width:18px;height:18px;transition:transform .3s var(--ease)}
+.svc-note a:hover svg{transform:translateX(5px)}
 
-/* about */
-.about{padding:100px 0;background:var(--ivory);position:relative;overflow:hidden}
-.about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:72px;align-items:center}
-.about-panel{position:relative;border-radius:28px;background:var(--navy);color:#fff;padding:52px 44px;min-height:440px;display:flex;flex-direction:column;justify-content:space-between;overflow:hidden;box-shadow:var(--shadow)}
-.about-panel:before{content:"";position:absolute;width:360px;height:360px;border-radius:50%;right:-140px;top:-140px;background:radial-gradient(circle,rgba(230,207,152,.32),transparent 70%)}
-.about-panel:after{content:"";position:absolute;inset:14px;border:1px solid rgba(230,207,152,.25);border-radius:20px;pointer-events:none}
-.about-panel .quote-big{position:relative;font-family:var(--serif);font-style:italic;font-weight:400;font-size:clamp(38px,4vw,54px);line-height:1.05;color:#fff}
-.about-panel .quote-big em{color:var(--gold-soft)}
-.about-panel .seal{position:relative;align-self:flex-start;display:inline-flex;align-items:center;gap:10px;border:1px solid rgba(230,207,152,.5);border-radius:999px;padding:10px 18px;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--gold-soft);font-weight:600}
-.about-panel .seal svg{width:14px;height:14px;fill:var(--gold-soft)}
-.about-copy h2{margin:16px 0 22px}
-.about-copy p{color:var(--muted);font-size:17px}
-.about-copy p+p{margin-top:14px}
-.steps{list-style:none;padding:0;margin:30px 0 34px;display:grid;gap:14px}
-.steps li{display:flex;gap:16px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:16px;padding:16px 18px}
-.steps .n{width:34px;height:34px;border-radius:50%;background:var(--champagne);color:var(--navy);display:grid;place-items:center;font-family:var(--serif);font-weight:600;flex:none}
-.steps b{display:block;color:var(--navy);font-size:15.5px}
-.steps span{color:var(--muted);font-size:14.5px}
+/* about: dark band */
+.about{position:relative;background:var(--midnight);color:#fff;padding:140px 0;overflow:hidden}
+.about:before{content:"";position:absolute;inset:0;background:radial-gradient(700px 520px at 12% 20%,rgba(240,203,120,.20),transparent 62%),radial-gradient(600px 500px at 100% 100%,rgba(80,140,200,.18),transparent 60%)}
+.about .wrap{position:relative;z-index:1}
+.about-grid{display:grid;grid-template-columns:.95fr 1.05fr;gap:96px;align-items:start}
+.about .quote{font-family:var(--display);font-weight:600;font-size:clamp(58px,8vw,112px);line-height:.92;letter-spacing:-.035em;color:#fff;margin-top:30px}
+.about .quote em{color:var(--gold-hi);display:block}
+.seal{margin-top:46px;display:inline-flex;align-items:center;gap:14px;padding:14px 24px;border:1px solid rgba(240,203,120,.5);border-radius:999px;font-size:11.5px;letter-spacing:.24em;text-transform:uppercase;font-weight:700;color:var(--gold-hi)}
+.seal svg{width:14px;height:14px;fill:var(--gold-hi)}
+.about-copy{padding-top:12px}
+.about-copy h2{color:#fff;font-size:clamp(34px,3.8vw,52px);line-height:1.04;margin-bottom:26px}
+.about-copy h2 em{color:var(--gold-hi)}
+.about-copy>p{color:rgba(255,255,255,.72);font-size:17px}
+.about-copy>p+p{margin-top:16px}
+.steps{list-style:none;padding:0;margin:44px 0 44px;border-top:1px solid var(--hair-light)}
+.steps li{display:grid;grid-template-columns:70px 1fr;gap:16px;align-items:baseline;padding:24px 0;border-bottom:1px solid var(--hair-light);transition:padding .4s var(--ease)}
+.steps li:hover{padding-left:12px}
+.steps .n{font-family:var(--display);font-size:42px;font-style:italic;color:var(--gold-hi);line-height:1}
+.steps b{display:block;font-size:17px;font-weight:700;color:#fff;margin-bottom:2px}
+.steps span{color:rgba(255,255,255,.62);font-size:14.5px}
 
 /* review */
-.review{padding:100px 0;background:var(--alabaster)}
-.review-inner{max-width:860px;margin:0 auto;text-align:center}
-.review .tag{display:inline-flex;align-items:center;gap:10px;font-size:12px;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:#9a7a2e}
-.review .mark{font-family:var(--serif);font-size:110px;line-height:.6;color:var(--gold-soft);display:block;margin:34px 0 0}
-.review blockquote{margin:0;font-family:var(--serif);font-weight:400;font-size:clamp(28px,3.6vw,44px);line-height:1.25;color:var(--navy);letter-spacing:-.01em}
-.review .divider{width:56px;height:1.5px;background:var(--gold);margin:32px auto 18px}
-.review small{font-size:14px;color:var(--muted)}
+.review{background:#fff;padding:150px 0 140px;position:relative;overflow:hidden}
+.review:before{content:"";position:absolute;left:50%;top:0;width:900px;height:900px;transform:translate(-50%,-52%);background:radial-gradient(circle,rgba(240,203,120,.22),transparent 65%);pointer-events:none}
+.review-inner{position:relative;max-width:1000px;margin:0 auto;text-align:center}
+.review .glyph{font-family:var(--display);font-weight:600;font-size:260px;line-height:.55;height:120px;color:var(--gold);opacity:.9;display:block;margin:40px 0 10px}
+.review blockquote{margin:0;font-family:var(--display);font-weight:500;font-size:clamp(40px,6vw,82px);line-height:1.02;letter-spacing:-.03em;color:var(--midnight)}
+.review blockquote em{font-weight:500;color:var(--gold-deep)}
+.review .rule{width:70px;height:1px;background:var(--gold);margin:50px auto 22px}
+.review small{font-size:12px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
 
 /* contact */
-.contact{padding:0 0 110px}
-.contact-panel{position:relative;overflow:hidden;border-radius:32px;background:linear-gradient(150deg,var(--navy),#1f3157);color:#fff;padding:68px 64px;display:grid;grid-template-columns:1.15fr .85fr;gap:56px;align-items:center;box-shadow:var(--shadow)}
-.contact-panel:before{content:"";position:absolute;width:520px;height:520px;border-radius:50%;right:-200px;bottom:-260px;background:radial-gradient(circle,rgba(230,207,152,.26),transparent 68%)}
-.contact-panel:after{content:"";position:absolute;inset:16px;border:1px solid rgba(230,207,152,.2);border-radius:22px;pointer-events:none}
-.contact-panel>*{position:relative;z-index:1}
-.contact .eyebrow{color:var(--gold-soft)}
-.contact h2{color:#fff;margin:16px 0 18px}
-.contact p{color:#cfd5e2;font-size:17px;max-width:480px}
-.contact-list{list-style:none;padding:0;margin:28px 0 0;display:grid;gap:12px}
-.contact-list li{display:flex;align-items:center;gap:12px;color:#e8e3d6;font-size:15px}
-.contact-list svg{width:18px;height:18px;flex:none;stroke:var(--gold-soft);fill:none;stroke-width:1.8}
-.contact-list a{color:#fff;font-weight:600}
-.contact-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:22px;padding:30px;display:grid;gap:14px;backdrop-filter:blur(6px)}
-.contact-card .lbl{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold-soft);font-weight:600}
-.contact-card .phone{font-family:var(--serif);font-size:clamp(28px,3vw,36px);color:#fff;line-height:1.1}
-.contact-card .btn{width:100%}
-.contact-card .sub{font-size:13px;color:#b9c1d1;text-align:center;margin-top:2px}
+.contact{padding:0 0 120px;background:#fff}
+.panel{position:relative;overflow:hidden;border-radius:10px;background:var(--midnight);color:#fff;padding:90px 80px;display:grid;grid-template-columns:1.1fr .9fr;gap:70px;align-items:center;box-shadow:0 50px 90px -50px rgba(10,22,40,.7)}
+.panel:before{content:"";position:absolute;inset:0;background:radial-gradient(640px 460px at 100% 0%,rgba(240,203,120,.32),transparent 62%),radial-gradient(500px 400px at 0% 100%,rgba(80,140,200,.2),transparent 62%)}
+.panel:after{content:"";position:absolute;inset:14px;border:1px solid rgba(240,203,120,.22);border-radius:4px;pointer-events:none}
+.panel>*{position:relative;z-index:1}
+.panel h2{color:#fff;font-size:clamp(42px,5vw,70px);margin:26px 0 24px}
+.panel h2 em{color:var(--gold-hi)}
+.panel p{color:rgba(255,255,255,.72);font-size:17px;max-width:470px}
+.clist{list-style:none;padding:0;margin:36px 0 0;display:grid;gap:14px}
+.clist li{display:flex;align-items:center;gap:14px;font-size:15px;color:rgba(255,255,255,.85)}
+.clist svg{width:20px;height:20px;stroke:var(--gold-hi);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.clist a{font-weight:600;color:#fff;border-bottom:1px solid rgba(240,203,120,.4);transition:border-color .2s}
+.clist a:hover{border-color:var(--gold-hi)}
+.ccard{background:linear-gradient(160deg,rgba(255,255,255,.12),rgba(255,255,255,.03));border:1px solid rgba(255,255,255,.18);border-radius:6px;padding:40px 36px;display:grid;gap:18px;backdrop-filter:blur(10px)}
+.ccard .lbl{font-size:11px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold-hi);font-weight:700}
+.ccard .phone{font-family:var(--display);font-weight:600;font-size:clamp(42px,4.2vw,56px);line-height:1;letter-spacing:-.02em;color:#fff;transition:color .2s}
+.ccard .phone:hover{color:var(--gold-hi)}
+.ccard .btn{width:100%}
+.ccard .sub{font-size:12.5px;color:rgba(255,255,255,.55);text-align:center}
 
-/* footer */
-footer{background:var(--navy);color:#cfd5e2;border-top:1px solid rgba(230,207,152,.2)}
-.foot{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap;padding:34px 0}
-.foot .brand-mark{width:38px;height:38px;border-radius:11px;background:rgba(255,255,255,.06)}
-.foot .brand-name{color:#fff;font-size:18px}
-.foot .brand-name span{color:var(--gold-soft)}
-.foot .brand small{color:#9aa4b8}
-.foot-links{display:flex;gap:26px;font-size:14px;flex-wrap:wrap}
-.foot-links a:hover{color:#fff}
-.foot-meta{font-size:14px}
-.foot-meta a{color:#fff;font-weight:600}
+footer{background:#06101e;color:rgba(255,255,255,.68)}
+.foot{display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;padding:38px 0;font-size:13.5px}
+.foot .mark{width:34px;height:34px}
+.foot .brand-txt{font-size:22px}
+.foot-links{display:flex;gap:30px;font-weight:600;letter-spacing:.06em;font-size:12.5px}
+.foot-links a:hover,.foot a.tel:hover{color:var(--gold-hi)}
+.foot a.tel{color:#fff;font-weight:700}
 
-/* mobile call bar */
-
-@media(max-width:980px){
-  .hero-grid{grid-template-columns:1fr;gap:56px}
-  .visual{justify-self:center;max-width:460px}
-  .about-grid{grid-template-columns:1fr;gap:44px}
-  .about-panel{min-height:340px}
-  .section-head{grid-template-columns:1fr;gap:18px}
-  .section-head p{justify-self:start}
-  .service-grid{grid-template-columns:1fr 1fr}
-  .service:last-child{grid-column:1 / -1}
-  .contact-panel{grid-template-columns:1fr;gap:36px;padding:52px 44px}
+@media(max-width:1000px){
+  .hero-grid{grid-template-columns:1fr;gap:20px;padding-bottom:80px}
+  .art{justify-self:center;max-width:440px;margin-top:20px}
+  .sec-head{grid-template-columns:1fr;gap:26px;margin-bottom:50px}
+  .sec-head p{justify-self:start}
+  .bento{grid-template-columns:1fr}
+  .svc{min-height:0}
+  .svc+.svc{border-left:0;border-top:1px solid var(--hair)}
+  .svc:first-child{border-radius:6px 6px 0 0}.svc:last-child{border-radius:0 0 6px 6px}
+  
+  .about-grid{grid-template-columns:1fr;gap:56px}
+  .panel{grid-template-columns:1fr;gap:44px;padding:64px 44px}
 }
-@media(max-width:760px){
+@media(max-width:780px){
   .wrap{width:calc(100% - 36px)}
-  .topbar{font-size:12px}
-  .topbar .loc{display:none}
-  .topbar .wrap{justify-content:center}
-  .nav{height:70px}
-  .navlinks{display:none;position:absolute;left:0;right:0;top:100%;background:var(--alabaster);border-bottom:1px solid var(--line);padding:10px 18px 18px;flex-direction:column;gap:0;box-shadow:0 20px 30px -20px rgba(21,35,63,.3)}
-  .navlinks a{padding:14px 4px;border-bottom:1px solid var(--line);font-size:16px}
-  .navlinks a:last-child{border-bottom:0}
+  .nav{height:68px}
+  .brand-txt{font-size:22px}
+  .brand-txt small{font-size:8.5px;letter-spacing:.22em}
+  .mark{width:36px;height:36px}
+  .navlinks{display:none;position:absolute;left:-18px;right:-18px;top:100%;background:rgba(10,22,40,.97);padding:8px 24px 22px;flex-direction:column;gap:0;border-bottom:1px solid var(--hair-light)}
+  .navlinks a{padding:17px 0;border-bottom:1px solid var(--hair-light);font-size:15px}
+  .navlinks a:last-child{border:0}
+  .navlinks a:after{display:none}
   .menu-toggle:checked ~ .navlinks{display:flex}
-  .menu-btn{display:grid;place-items:center;width:46px;height:46px;border-radius:12px;border:1px solid var(--line);background:#fff;cursor:pointer;flex:none}
-  .menu-btn svg{width:22px;height:22px;stroke:var(--navy);fill:none;stroke-width:2;stroke-linecap:round}
+  .menu-btn{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;border:1px solid var(--hair-light);cursor:pointer;flex:none}
+  .menu-btn svg{width:22px;height:22px;stroke:#fff;fill:none;stroke-width:1.8;stroke-linecap:round}
   .menu-btn .x{display:none}
   .menu-toggle:checked ~ .menu-btn .x{display:block}
   .menu-toggle:checked ~ .menu-btn .bars{display:none}
   .nav-cta{display:none}
-  .site-header .nav{position:relative}
-  .hero{padding:48px 0 64px}
+  .hero{padding-top:56px}
+  .hero h1{font-size:clamp(54px,15vw,76px);margin:24px 0 26px}
   .hero-actions .btn{flex:1 1 100%}
-  .trust-row{gap:10px 18px}
-  .services,.about,.review{padding:72px 0}
-  .service-grid{grid-template-columns:1fr}
-  .service:last-child{grid-column:auto}
-  .contact-panel{padding:44px 26px;border-radius:26px}
-  .contact-panel:after{inset:10px;border-radius:18px}
-  .about-panel{padding:44px 30px}
-  .services-note{padding:18px 20px}
+  .facts .wrap{grid-template-columns:1fr}
+  .fact,.fact+.fact{padding:18px 0;border-left:0}
+  .fact+.fact{border-top:1px solid var(--hair-light)}
+  .pill.p1{left:0;top:6%}
+  .pill.p2{right:0;bottom:8%}
+  .services{padding:90px 0}
+  .about{padding:96px 0}
+  .review{padding:96px 0}
+  .review .glyph{font-size:180px;height:80px}
+  .contact{padding-bottom:70px}
+  .panel{padding:54px 26px;border-radius:8px}
+  .svc{padding:36px 26px 32px}
+  .svc .no{font-size:76px}
+  .svc h3{font-size:32px}
+  .steps li{grid-template-columns:52px 1fr}
+  .steps .n{font-size:36px}
+  .svc-note p{font-size:22px}
+  .foot{flex-direction:column;align-items:flex-start}
 }
-@media(max-width:420px){
-  .brand-name{font-size:18px}
-  .brand-mark{width:40px;height:40px}
-  .visual{aspect-ratio:1/1.12}
-  .float-card{padding:11px 13px;gap:10px}
-  .float-card .ic{width:34px;height:34px}
-  .fc-1{left:-2px}
-  .card-label{left:26px;bottom:26px}
-  .card-label strong{font-size:22px}
-}
-@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
 
-<div class="topbar"><div class="wrap">
-  <span class="loc"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6a2.5 2.5 0 0 1 0 5.5z"/></svg>Fitchburg, Wisconsin</span>
-  <span>Talk with Marisol &nbsp;·&nbsp; <a href="tel:+16082099366">(608) 209-9366</a></span>
-</div></div>
-
 <header class="site-header">
   <div class="wrap nav">
     <a class="brand" href="#home" aria-label="Supreme Stars Cleaning LLC, home">
-      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2.5l2.8 6 6.6.8-4.9 4.5 1.3 6.5L12 17.1l-5.8 3.2 1.3-6.5L2.6 9.3l6.6-.8z"/></svg></span>
-      <span class="brand-name"><b>Supreme <span>Stars</span></b><small>Cleaning LLC · Fitchburg, WI</small></span>
+      <svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F0CB78"/><stop offset="1" stop-color="#D6A84E"/></linearGradient></defs><circle cx="20" cy="20" r="19" fill="none" stroke="url(#g1)" stroke-width="1.2"/><path d="M20 6l2.8 11.2L34 20l-11.2 2.8L20 34l-2.8-11.2L6 20l11.2-2.8z" fill="url(#g1)"/></svg>
+      <span class="brand-txt">Supreme <i>Stars</i><small>Cleaning LLC · Fitchburg, WI</small></span>
     </a>
     <input class="menu-toggle" type="checkbox" id="menu-toggle" hidden aria-hidden="true">
     <nav class="navlinks" aria-label="Main navigation">
@@ -282,148 +277,98 @@ footer{background:var(--navy);color:#cfd5e2;border-top:1px solid rgba(230,207,15
       <a href="#contact">Contact</a>
     </nav>
     <label class="menu-btn" for="menu-toggle" aria-label="Open menu">
-      <svg class="bars" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      <svg class="bars" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>
       <svg class="x" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
     </label>
-    <a class="btn btn-navy nav-cta" href="tel:+16082099366">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
-      (608) 209-9366
-    </a>
+    <a class="btn btn-gold nav-cta" href="tel:+16082099366">(608) 209-9366</a>
   </div>
 </header>
 
 <main>
 <section class="hero" id="home">
+  <div class="grain"></div>
   <div class="wrap hero-grid">
     <div>
-      <span class="eyebrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.8 6 6.6.8-4.9 4.5 1.3 6.5L12 17.1l-5.8 3.2 1.3-6.5L2.6 9.3l6.6-.8z"/></svg>Home cleaning · Fitchburg, WI</span>
+      <span class="eyebrow">Home cleaning · Fitchburg, Wisconsin</span>
       <h1>Make room for <em>better days.</em></h1>
       <p class="lead">A clean home gives you one less thing to think about. Tell Marisol what needs doing and talk through the right cleaning service for your space.</p>
       <div class="hero-actions">
-        <a class="btn btn-gold" href="tel:+16082099366">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg>
-          Call (608) 209-9366
-        </a>
-        <a class="btn btn-line" href="#services">See what we clean</a>
-      </div>
-      <div class="trust-row">
-        <span><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Local Fitchburg business</span>
-        <span><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>Led by Marisol</span>
-        <span><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>One-time or regular cleaning</span>
+        <a class="btn btn-gold" href="tel:+16082099366">Call (608) 209-9366
+          <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn-ghost" href="#services">See what we clean</a>
       </div>
     </div>
 
-    <div class="visual" role="img" aria-label="Illustration of a bright, tidy living room">
-      <div class="card-main">
-        <svg class="scene" viewBox="0 0 500 510" aria-hidden="true" preserveAspectRatio="xMidYMid slice">
-          <defs>
-            <linearGradient id="win" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f7ecd0"/><stop offset="1" stop-color="#e3cfa0"/></linearGradient>
-            <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2a3d66"/><stop offset="1" stop-color="#1a2948"/></linearGradient>
-          </defs>
-          <!-- light beam -->
-          <path d="M150 70 L350 70 L440 400 L60 400 Z" fill="#e6cf98" opacity=".06"/>
-          <!-- window -->
-          <rect x="150" y="62" width="200" height="190" rx="100" fill="url(#win)" opacity=".92"/>
-          <path d="M250 62v190M150 150h200" stroke="#1d2f52" stroke-width="6"/>
-          <rect x="150" y="62" width="200" height="190" rx="100" fill="none" stroke="#e6cf98" stroke-width="5"/>
-          <!-- plant -->
-          <path d="M92 300c-18-40-8-78 8-96 6 26 4 62-2 96z" fill="#7fa08c"/>
-          <path d="M100 300c4-48 26-76 44-84-4 30-20 62-38 84z" fill="#9bb9a6"/>
-          <path d="M86 300c-6-36-26-56-44-60 6 26 22 48 38 60z" fill="#688a77"/>
-          <path d="M70 300h46l-6 52H76z" fill="#c9a24f"/>
-          <!-- sofa -->
-          <rect x="150" y="262" width="230" height="96" rx="22" fill="#efe6d2"/>
-          <rect x="170" y="236" width="190" height="60" rx="18" fill="#f7f1e3"/>
-          <rect x="136" y="286" width="34" height="76" rx="14" fill="#e2d5bb"/>
-          <rect x="360" y="286" width="34" height="76" rx="14" fill="#e2d5bb"/>
-          <rect x="186" y="258" width="44" height="40" rx="10" fill="#d8b56a" transform="rotate(-8 208 278)"/>
-          <rect x="300" y="258" width="44" height="40" rx="10" fill="#9bb9a6" transform="rotate(8 322 278)"/>
-          <!-- floor -->
-          <rect x="30" y="356" width="440" height="150" fill="url(#floor)"/>
-          <path d="M30 356h440" stroke="#e6cf98" stroke-width="2" opacity=".35"/>
-          <!-- rug -->
-          <ellipse cx="262" cy="382" rx="170" ry="20" fill="#e6cf98" opacity=".18"/>
-          <!-- sparkles -->
-          <path d="M410 150l4 10 10 4-10 4-4 10-4-10-10-4 10-4z" fill="#e6cf98"/>
-          <path d="M112 110l3 7 7 3-7 3-3 7-3-7-7-3 7-3z" fill="#e6cf98" opacity=".8"/>
-          <path d="M380 232l2.5 6 6 2.5-6 2.5-2.5 6-2.5-6-6-2.5 6-2.5z" fill="#fff" opacity=".7"/>
-        </svg>
-        <div class="card-label"><small>Supreme Stars Cleaning LLC</small><strong>A fresh start for your home.</strong></div>
-      </div>
-      <svg class="spark a" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg>
-      <svg class="spark b" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg>
-      <div class="float-card fc-1">
-        <span class="ic"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
-        <div><b>Fitchburg, WI</b><span>Local cleaning service</span></div>
-      </div>
-      <div class="float-card fc-2">
-        <span class="ic"><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span>
-        <div><b>Talk with Marisol</b><span>(608) 209-9366</span></div>
-      </div>
+    <div class="art" role="img" aria-label="Decorative starburst emblem">
+      <svg class="orbit" viewBox="0 0 520 520" aria-hidden="true">
+        <defs>
+          <radialGradient id="halo" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#F0CB78" stop-opacity=".35"/><stop offset="1" stop-color="#F0CB78" stop-opacity="0"/></radialGradient>
+          <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F0CB78" stop-opacity=".9"/><stop offset="1" stop-color="#F0CB78" stop-opacity=".05"/></linearGradient>
+        </defs>
+        <circle cx="260" cy="260" r="250" fill="url(#halo)"/>
+        <circle cx="260" cy="260" r="238" fill="none" stroke="url(#ring)" stroke-width="1"/>
+        <circle cx="260" cy="260" r="188" fill="none" stroke="rgba(255,255,255,.16)" stroke-width="1"/>
+        <circle cx="260" cy="260" r="138" fill="none" stroke="url(#ring)" stroke-width="1" stroke-dasharray="2 7"/>
+        <g stroke="rgba(240,203,120,.35)" stroke-width="1"><path d="M260 8v60M260 452v60M8 260h60M452 260h60"/><path d="M82 82l36 36M402 402l36 36M438 82l-36 36M118 402l-36 36" stroke="rgba(255,255,255,.18)"/></g>
+      </svg>
+      <div class="core"><svg viewBox="0 0 100 100" aria-hidden="true"><defs><linearGradient id="sg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF1C9"/><stop offset=".5" stop-color="#F0CB78"/><stop offset="1" stop-color="#D6A84E"/></linearGradient></defs><path d="M50 2c3 26 22 45 48 48-26 3-45 22-48 48-3-26-22-45-48-48C28 47 47 28 50 2z" fill="url(#sg)"/><path d="M50 2c1.5 26 5 40 0 48-5-8-1.5-22 0-48zM98 50c-26 1.5-40 5-48 0 8-5 22-1.5 48 0z" fill="#fff" opacity=".35"/></svg></div>
+      <svg class="tw t1" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0l2.4 9.6L24 12l-9.6 2.4L12 24l-2.4-9.6L0 12l9.6-2.4z"/></svg>
+      <svg class="tw t2" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0l2.4 9.6L24 12l-9.6 2.4L12 24l-2.4-9.6L0 12l9.6-2.4z"/></svg>
+      <svg class="tw t3" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0l2.4 9.6L24 12l-9.6 2.4L12 24l-2.4-9.6L0 12l9.6-2.4z"/></svg>
+      <div class="pill p1"><span class="dot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span><div>Fitchburg, WI<span>Local cleaning service</span></div></div>
+      <div class="pill p2"><span class="dot"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg></span><div>Talk with Marisol<span>(608) 209-9366</span></div></div>
     </div>
   </div>
+  <div class="facts"><div class="wrap">
+    <div class="fact"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0l2.4 9.6L24 12l-9.6 2.4L12 24l-2.4-9.6L0 12l9.6-2.4z"/></svg><div><b>Local business</b><span>Based in Fitchburg, Wisconsin</span></div></div>
+    <div class="fact"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0l2.4 9.6L24 12l-9.6 2.4L12 24l-2.4-9.6L0 12l9.6-2.4z"/></svg><div><b>Led by Marisol</b><span>Talk directly with her</span></div></div>
+    <div class="fact"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0l2.4 9.6L24 12l-9.6 2.4L12 24l-2.4-9.6L0 12l9.6-2.4z"/></svg><div><b>Your schedule</b><span>One-time or regular cleaning</span></div></div>
+  </div></div>
 </section>
 
-<div class="ribbon"><div class="wrap">
+<div class="band"><div class="wrap">
   <span>Less mess</span>
-  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg>
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0l2.4 9.6L24 12l-9.6 2.4L12 24l-2.4-9.6L0 12l9.6-2.4z"/></svg>
   <span>More breathing room</span>
-  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0l2.6 9.4L24 12l-9.4 2.6L12 24l-2.6-9.4L0 12l9.4-2.6z"/></svg>
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0l2.4 9.6L24 12l-9.6 2.4L12 24l-2.4-9.6L0 12l9.6-2.4z"/></svg>
   <span>More time for you</span>
 </div></div>
 
 <section class="services" id="services">
   <div class="wrap">
-    <div class="section-head">
+    <div class="sec-head">
       <div>
-        <span class="eyebrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.8 6 6.6.8-4.9 4.5 1.3 6.5L12 17.1l-5.8 3.2 1.3-6.5L2.6 9.3l6.6-.8z"/></svg>Cleaning services</span>
-        <h2>Let's get your space<br>feeling good again.</h2>
+        <span class="eyebrow">Cleaning services</span>
+        <h2>Let's get your space <em>feeling good again.</em></h2>
       </div>
       <p>Every home and every job is different. Start with what you need, then call Marisol to talk through the details and availability.</p>
     </div>
 
-    <div class="service-grid">
-      <article class="service">
-        <div class="head">
-          <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></span>
-          <span class="num">01 · Routine</span>
-        </div>
+    <div class="bento">
+      <article class="svc">
+        <div class="no">01</div>
+        <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg></div>
         <h3>Home cleaning</h3>
         <p>For the everyday spaces that need attention. Ask about a one-time visit or a regular cleaning schedule.</p>
-        <ul>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.6 6.1 6.6.6-5 4.4 1.5 6.4L12 16.2l-5.7 3.3 1.5-6.4-5-4.4 6.6-.6z"/></svg>Everyday living spaces</li>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.6 6.1 6.6.6-5 4.4 1.5 6.4L12 16.2l-5.7 3.3 1.5-6.4-5-4.4 6.6-.6z"/></svg>One-time or regular schedule</li>
-        </ul>
+        <ul><li>Everyday living spaces</li><li>One-time or regular schedule</li></ul>
       </article>
-
-      <article class="service">
-        <div class="head">
-          <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8l9-4 9 4-9 4z"/><path d="M3 8v9l9 4 9-4V8"/><path d="M12 12v9"/></svg></span>
-          <span class="num">02 · Moving</span>
-        </div>
+      <article class="svc">
+        <div class="no">02</div>
+        <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8l9-4 9 4-9 4z"/><path d="M3 8v9l9 4 9-4V8"/><path d="M12 12v9"/></svg></div>
         <h3>Move-in / move-out</h3>
         <p>Getting ready for a move? Talk through the home, timing, and the areas you want cleaned.</p>
-        <ul>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.6 6.1 6.6.6-5 4.4 1.5 6.4L12 16.2l-5.7 3.3 1.5-6.4-5-4.4 6.6-.6z"/></svg>Plan around your moving date</li>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.6 6.1 6.6.6-5 4.4 1.5 6.4L12 16.2l-5.7 3.3 1.5-6.4-5-4.4 6.6-.6z"/></svg>Choose the areas to clean</li>
-        </ul>
+        <ul><li>Plan around your moving date</li><li>Choose the areas to clean</li></ul>
       </article>
-
-      <article class="service">
-        <div class="head">
-          <span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z"/><path d="M19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9z"/></svg></span>
-          <span class="num">03 · One-off</span>
-        </div>
+      <article class="svc">
+        <div class="no">03</div>
+        <div class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z"/><path d="M19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9z"/></svg></div>
         <h3>One-time cleaning</h3>
         <p>Have a particular job in mind? Describe the space and what needs doing to see if it's a fit.</p>
-        <ul>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.6 6.1 6.6.6-5 4.4 1.5 6.4L12 16.2l-5.7 3.3 1.5-6.4-5-4.4 6.6-.6z"/></svg>A specific job or occasion</li>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.6 6.1 6.6.6-5 4.4 1.5 6.4L12 16.2l-5.7 3.3 1.5-6.4-5-4.4 6.6-.6z"/></svg>Tell Marisol what needs doing</li>
-        </ul>
+        <ul><li>A specific job or occasion</li><li>Tell Marisol what needs doing</li></ul>
       </article>
     </div>
 
-    <div class="services-note">
+    <div class="svc-note">
       <p>Not sure which service fits? Marisol can talk through the details with you.</p>
       <a href="tel:+16082099366">Call (608) 209-9366 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
     </div>
@@ -432,52 +377,56 @@ footer{background:var(--navy);color:#cfd5e2;border-top:1px solid rgba(230,207,15
 
 <section class="about" id="about">
   <div class="wrap about-grid">
-    <div class="about-panel">
-      <div class="quote-big">A little<br>shine goes<br><em>a long way.</em></div>
-      <div class="seal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.8 6 6.6.8-4.9 4.5 1.3 6.5L12 17.1l-5.8 3.2 1.3-6.5L2.6 9.3l6.6-.8z"/></svg>Local Fitchburg business</div>
+    <div>
+      <span class="eyebrow">The person behind the clean</span>
+      <div class="quote">A little shine goes <em>a long way.</em></div>
+      <div class="seal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 0l2.4 9.6L24 12l-9.6 2.4L12 24l-2.4-9.6L0 12l9.6-2.4z"/></svg>Local Fitchburg business</div>
     </div>
     <div class="about-copy">
-      <span class="eyebrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.8 6 6.6.8-4.9 4.5 1.3 6.5L12 17.1l-5.8 3.2 1.3-6.5L2.6 9.3l6.6-.8z"/></svg>The person behind the clean</span>
-      <h2>Good cleaning starts with a good conversation.</h2>
+      <h2>Good cleaning starts with <em>a good conversation.</em></h2>
       <p>Supreme Stars Cleaning LLC is based in Fitchburg, Wisconsin, and led by Marisol. Whether you're looking for help with your home or have a specific cleaning job coming up, get in touch and talk it through.</p>
       <p>Let Marisol know what you're looking for. She can discuss the details, availability, and pricing with you.</p>
       <ol class="steps">
-        <li><span class="n">1</span><div><b>Call Marisol</b><span>Reach her directly at (608) 209-9366.</span></div></li>
-        <li><span class="n">2</span><div><b>Describe your space</b><span>Share what needs doing and the timing that works for you.</span></div></li>
-        <li><span class="n">3</span><div><b>Talk through the details</b><span>Discuss availability and pricing, and see if it's a fit.</span></div></li>
+        <li><span class="n">i.</span><div><b>Call Marisol</b><span>Reach her directly at (608) 209-9366.</span></div></li>
+        <li><span class="n">ii.</span><div><b>Describe your space</b><span>Share what needs doing and the timing that works for you.</span></div></li>
+        <li><span class="n">iii.</span><div><b>Talk through the details</b><span>Discuss availability and pricing, and see if it's a fit.</span></div></li>
       </ol>
-      <a class="btn btn-navy" href="tel:+16082099366">Talk with Marisol</a>
+      <a class="btn btn-gold" href="tel:+16082099366">Talk with Marisol
+        <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
     </div>
   </div>
 </section>
 
 <section class="review" id="reviews">
   <div class="wrap review-inner">
-    <span class="tag"><svg width="14" height="14" viewBox="0 0 24 24" fill="#c9a24f" aria-hidden="true"><path d="M12 2l2.8 6 6.6.8-4.9 4.5 1.3 6.5L12 17.1l-5.8 3.2 1.3-6.5L2.6 9.3l6.6-.8z"/></svg>Customer feedback</span>
-    <span class="mark" aria-hidden="true">“</span>
-    <blockquote>Very friendly staff. They were very fast and thorough. Did an excellent job.</blockquote>
-    <div class="divider"></div>
+    <span class="eyebrow">Customer feedback</span>
+    <span class="glyph" aria-hidden="true">“</span>
+    <blockquote>Very friendly staff. They were very fast and thorough. <em>Did an excellent job.</em></blockquote>
+    <div class="rule"></div>
     <small>Customer review from a public business listing</small>
   </div>
 </section>
 
 <section class="contact" id="contact">
-  <div class="wrap contact-panel">
-    <div>
-      <span class="eyebrow"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.8 6 6.6.8-4.9 4.5 1.3 6.5L12 17.1l-5.8 3.2 1.3-6.5L2.6 9.3l6.6-.8z"/></svg>Get in touch</span>
-      <h2>Ready for a little more breathing room?</h2>
-      <p>Call Marisol to ask about availability and get a quote. A quick conversation is the best place to start.</p>
-      <ul class="contact-list">
-        <li><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><a href="tel:+16082099366">(608) 209-9366</a></li>
-        <li><svg viewBox="0 0 24 24" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><a href="https://www.google.com/maps/search/?api=1&query=Fitchburg+Wisconsin" target="_blank" rel="noopener">Fitchburg, Wisconsin</a></li>
-      </ul>
-    </div>
-    <div class="contact-card">
-      <span class="lbl">Request a quote</span>
-      <a class="phone" href="tel:+16082099366">(608) 209-9366</a>
-      <a class="btn btn-gold" href="tel:+16082099366">Call Marisol</a>
-      <a class="btn btn-line-light" href="https://www.google.com/maps/search/?api=1&query=Fitchburg+Wisconsin" target="_blank" rel="noopener">View Fitchburg, WI</a>
-      <p class="sub">Tap to call from your phone.</p>
+  <div class="wrap">
+    <div class="panel">
+      <div>
+        <span class="eyebrow">Get in touch</span>
+        <h2>Ready for a little <em>more breathing room?</em></h2>
+        <p>Call Marisol to ask about availability and get a quote. A quick conversation is the best place to start.</p>
+        <ul class="clist">
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/></svg><a href="tel:+16082099366">(608) 209-9366</a></li>
+          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><a href="https://www.google.com/maps/search/?api=1&query=Fitchburg+Wisconsin" target="_blank" rel="noopener">Fitchburg, Wisconsin</a></li>
+        </ul>
+      </div>
+      <div class="ccard">
+        <span class="lbl">Request a quote</span>
+        <a class="phone" href="tel:+16082099366">(608) 209-9366</a>
+        <a class="btn btn-gold" href="tel:+16082099366">Call Marisol
+          <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn-ghost" href="https://www.google.com/maps/search/?api=1&query=Fitchburg+Wisconsin" target="_blank" rel="noopener">View Fitchburg, WI</a>
+        <p class="sub">Tap to call from your phone.</p>
+      </div>
     </div>
   </div>
 </section>
@@ -486,15 +435,13 @@ footer{background:var(--navy);color:#cfd5e2;border-top:1px solid rgba(230,207,15
 <footer>
   <div class="wrap foot">
     <a class="brand" href="#home">
-      <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2.5l2.8 6 6.6.8-4.9 4.5 1.3 6.5L12 17.1l-5.8 3.2 1.3-6.5L2.6 9.3l6.6-.8z"/></svg></span>
-      <span class="brand-name"><b>Supreme <span>Stars</span></b><small>Cleaning LLC</small></span>
+      <svg class="mark" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="none" stroke="#D6A84E" stroke-width="1.2"/><path d="M20 6l2.8 11.2L34 20l-11.2 2.8L20 34l-2.8-11.2L6 20l11.2-2.8z" fill="#D6A84E"/></svg>
+      <span class="brand-txt">Supreme <i>Stars</i></span>
     </a>
     <nav class="foot-links" aria-label="Footer"><a href="#services">Services</a><a href="#about">About</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a></nav>
-    <span class="foot-meta">Fitchburg, WI &nbsp;·&nbsp; <a href="tel:+16082099366">(608) 209-9366</a></span>
+    <span>Fitchburg, WI &nbsp;·&nbsp; <a class="tel" href="tel:+16082099366">(608) 209-9366</a></span>
   </div>
 </footer>
-
-
 
 <script>
 document.querySelectorAll('.navlinks a').forEach(function(a){a.addEventListener('click',function(){var t=document.getElementById('menu-toggle');if(t)t.checked=false;});});
